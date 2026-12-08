@@ -194,6 +194,7 @@ export type Project = {
   href?: string; // omit to render as a non-clickable case study
   linkLabel?: string; // cursor label on hover, defaults to "Visit"
   image?: string; // screenshot or cover in /public/projects
+  imageTop?: boolean; // crop from the top (screenshots) instead of the centre (covers)
   accentText?: string;
   featured?: boolean;
 };
@@ -207,6 +208,7 @@ export const projects: Project[] = [
     role: "Lead contributor",
     href: "https://azure-samples.github.io/postgres-hub/",
     image: "/projects/postgres-hub.jpg",
+    imageTop: true,
     accentText: "Released by Microsoft",
     featured: true,
     description:

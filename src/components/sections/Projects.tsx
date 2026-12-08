@@ -168,7 +168,10 @@ function Card({ p, stacked = false }: { p: Project; stacked?: boolean }) {
                 src={p.image}
                 alt={`${p.title} screenshot`}
                 loading="lazy"
-                className="size-full object-cover object-top opacity-85 transition-all duration-700 group-hover:scale-[1.03] group-hover:opacity-100"
+                className={cn(
+                  "size-full object-cover opacity-85 transition-all duration-700 group-hover:scale-[1.03] group-hover:opacity-100",
+                  p.imageTop ? "object-top" : "object-center",
+                )}
               />
             </div>
           )}

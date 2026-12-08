@@ -13,7 +13,7 @@ export default function Leadership() {
           index="05"
           label="Beyond the editor"
           title={"Leadership, stages\nand volunteer work"}
-          note="Most of my best engineering work came from being willing to run the room, not just the build."
+          note="Toastmasters, student leadership, mentoring and volunteering."
         />
 
         <div className="mt-14 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">

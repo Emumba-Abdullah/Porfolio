@@ -64,7 +64,7 @@ export default function Recommendations() {
           index="06"
           label="Recommendations"
           title={"What colleagues\nhave said"}
-          note={`${recommendations.length} recommendations from LinkedIn — the people who shipped alongside me.`}
+          note={`${recommendations.length} recommendations on LinkedIn from managers, mentors and teammates.`}
         />
 
         <div

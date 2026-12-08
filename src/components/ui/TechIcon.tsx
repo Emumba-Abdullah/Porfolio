@@ -40,6 +40,11 @@ import {
   SiHtml5,
   SiCss,
   SiLangchain,
+  SiGo,
+  SiFlutter,
+  SiKotlin,
+  SiClaude,
+  SiGithubactions,
 } from "react-icons/si";
 import { FaAws } from "react-icons/fa6";
 import { RiOpenaiFill } from "react-icons/ri";
@@ -88,6 +93,11 @@ export const TECH: Record<string, { Icon: IconType; label: string; color: string
   openai: { Icon: RiOpenaiFill, label: "OpenAI API", color: "#FFFFFF" },
   langchain: { Icon: SiLangchain, label: "LangChain", color: "#FFFFFF" },
   rag: { Icon: TbVectorTriangle, label: "RAG", color: "#C8FF00" },
+  go: { Icon: SiGo, label: "Go", color: "#00ADD8" },
+  flutter: { Icon: SiFlutter, label: "Flutter", color: "#02569B" },
+  kotlin: { Icon: SiKotlin, label: "Kotlin Multiplatform", color: "#7F52FF" },
+  claude: { Icon: SiClaude, label: "Claude API", color: "#D97757" },
+  actions: { Icon: SiGithubactions, label: "GitHub Actions", color: "#2088FF" },
 };
 
 export function TechIcon({

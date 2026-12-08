@@ -47,8 +47,8 @@ export default function Skills() {
         <SectionHeading
           index="04"
           label="Stack"
-          title={"The tools, and how\ndeep I go with them"}
-          note="Grouped by what I actually use day to day — not everything I've ever touched."
+          title={"The tools\nI work with"}
+          note="Grouped by area, with the ones I use most first."
         />
 
         <div className="mt-14 space-y-px overflow-hidden rounded-2xl border border-line bg-line">

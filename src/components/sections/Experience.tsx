@@ -23,8 +23,8 @@ export default function Experience() {
         <SectionHeading
           index="03"
           label="Experience"
-          title={"Two years, one company,\na very steep curve"}
-          note="Emumba, Islamabad — from intern to Software Engineer II, mostly by taking the work nobody had claimed yet."
+          title={"Where I've worked\nand what I did there"}
+          note="Intern to Software Engineer II at Emumba, then full stack at SporTech."
         />
 
         {/* timeline */}

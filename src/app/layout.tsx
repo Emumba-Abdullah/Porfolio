@@ -3,7 +3,7 @@ import "./globals.css";
 import { site } from "@/lib/data";
 
 const description =
-  "Mirza Abdullah Bin Abrar — Full-stack product engineer in Islamabad. Enterprise React & TypeScript, FastAPI, AWS and AI-powered products. Built PostgresHub for Microsoft Build.";
+  "Mirza Abdullah Bin Abrar, full-stack and AI engineer in Islamabad. React, TypeScript, Next.js, Go, FastAPI and AI features. Lead contributor to PostgreSQL Hub, released by Microsoft. Available for freelance projects.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -59,18 +59,20 @@ const jsonLd = {
   telephone: site.phone,
   url: site.url,
   address: { "@type": "PostalAddress", addressLocality: "Islamabad", addressCountry: "PK" },
-  worksFor: { "@type": "Organization", name: "Emumba Pvt. Ltd." },
   alumniOf: { "@type": "CollegeOrUniversity", name: "Bahria University, Islamabad" },
   sameAs: [
-    "https://github.com/MABA1001",
+    "https://github.com/Emumba-Abdullah",
     "https://www.linkedin.com/in/mirza-abdullah-bin-abrar/",
+    site.upwork,
   ],
   knowsAbout: [
     "React",
     "TypeScript",
     "Next.js",
+    "Go",
     "FastAPI",
     "Node.js",
+    "Flutter",
     "AWS",
     "Docker",
     "Retrieval-Augmented Generation",

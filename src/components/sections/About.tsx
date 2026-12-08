@@ -25,7 +25,7 @@ export default function About() {
         <SectionHeading
           index="02"
           label="About"
-          title={"Full-stack, in the\nliteral sense"}
+          title={"A bit about me\nand how I work"}
         />
 
         <div className="mt-14 grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
@@ -81,8 +81,8 @@ export default function About() {
                 animate={{ y: [0, 9, 0] }}
                 transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut", delay: 0.6 }}
               >
-                <p className="mono-label text-acid/80">Currently</p>
-                <p className="mt-0.5 text-sm font-medium text-bone">SE II @ Emumba</p>
+                <p className="mono-label text-acid/80">Most recently</p>
+                <p className="mt-0.5 text-sm font-medium text-bone">SE II @ SporTech</p>
               </motion.div>
             </motion.div>
           </div>
@@ -132,7 +132,7 @@ export default function About() {
                     <FiArrowUpRight className="relative size-4 transition-colors group-hover:text-black" />
                   </a>
                 </Magnetic>
-                <span className="mono-label">PDF · 1 page</span>
+                <span className="mono-label">PDF · 2 pages</span>
               </div>
             </FadeIn>
 

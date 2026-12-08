@@ -64,8 +64,8 @@ export default function Projects() {
         <SectionHeading
           index="01"
           label="Selected work"
-          title={"Things I built that\nshipped to real users"}
-          note={`${projects.length} projects · Microsoft, Fortune 500 & enterprise clients`}
+          title={"Selected projects,\nand what I did on each"}
+          note={`${projects.length} projects · Microsoft, enterprise clients and a sports platform`}
         />
       </div>
 
@@ -129,7 +129,7 @@ function Card({ p, stacked = false }: { p: Project; stacked?: boolean }) {
       <Tag
         {...(p.href ? { href: p.href, target: "_blank", rel: "noreferrer" } : {})}
         data-cursor={p.href ? "view" : "hover"}
-        data-cursor-label={p.href ? "Visit" : undefined}
+        data-cursor-label={p.href ? (p.linkLabel ?? "Visit") : undefined}
         className={cn(
           "group relative flex h-full flex-col justify-between overflow-hidden rounded-2xl border border-line bg-ink-2 p-6 transition-colors duration-500 hover:border-acid/40 md:p-8",
           // Never taller than the pinned viewport box, or the card gets cropped
@@ -155,6 +155,23 @@ function Card({ p, stacked = false }: { p: Project; stacked?: boolean }) {
         </span>
 
         <div className="relative">
+          {p.image && (
+            <div
+              className={cn(
+                "mb-6 overflow-hidden rounded-xl border border-line/80 bg-ink-3",
+                // Pinned cards must fit the viewport, so drop the image on short screens
+                stacked ? "h-48 md:h-64" : "h-32 xl:h-36 [@media(max-height:860px)]:hidden",
+              )}
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={p.image}
+                alt={`${p.title} screenshot`}
+                loading="lazy"
+                className="size-full object-cover object-top opacity-85 transition-all duration-700 group-hover:scale-[1.03] group-hover:opacity-100"
+              />
+            </div>
+          )}
           <div className="flex items-start justify-between gap-4">
             <div>
               <span className="mono-label">
@@ -178,7 +195,7 @@ function Card({ p, stacked = false }: { p: Project; stacked?: boolean }) {
           <p className="mt-4 text-sm leading-relaxed text-mute">{p.description}</p>
 
           <ul className="mt-5 space-y-2">
-            {p.highlights.slice(0, stacked ? 4 : 3).map((h) => (
+            {p.highlights.slice(0, stacked ? 4 : p.image ? 2 : 3).map((h) => (
               <li key={h} className="flex gap-2.5 text-sm leading-relaxed text-mute/90">
                 <FiCornerDownRight className="mt-1 size-3.5 shrink-0 text-acid/70" />
                 <span>{h}</span>

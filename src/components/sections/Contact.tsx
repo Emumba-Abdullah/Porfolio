@@ -5,13 +5,14 @@ import { useEffect, useRef, useState } from "react";
 import { FiArrowUpRight, FiCheck, FiCopy } from "react-icons/fi";
 import { SiGithub } from "react-icons/si";
 import { FaLinkedinIn } from "react-icons/fa6";
+import { SiUpwork } from "react-icons/si";
 import { MdMailOutline } from "react-icons/md";
 import { navLinks, site, socials } from "@/lib/data";
 import Magnetic from "../ui/Magnetic";
 import Marquee from "../ui/Marquee";
 import { FadeIn, SplitText } from "../ui/Reveal";
 
-const ICONS = { github: SiGithub, linkedin: FaLinkedinIn, mail: MdMailOutline } as const;
+const ICONS = { github: SiGithub, linkedin: FaLinkedinIn, upwork: SiUpwork, mail: MdMailOutline } as const;
 
 export default function Contact() {
   const ref = useRef<HTMLElement>(null);

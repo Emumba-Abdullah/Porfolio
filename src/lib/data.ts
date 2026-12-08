@@ -263,6 +263,7 @@ export const projects: Project[] = [
     subtitle: "Microsoft",
     year: "2025 — 2026",
     role: "Team lead for three months",
+    image: "/projects/solution-accelerator.jpg",
     accentText: "Built for Microsoft",
     description:
       "A generative AI reference solution that Microsoft offers to enterprise customers. I led a team of two engineers and owned delivery for three months, across the frontend, backend fixes, RAG and deployment.",
@@ -315,6 +316,7 @@ export const projects: Project[] = [
     subtitle: "Enterprise client · NDA",
     year: "2024 — 2025",
     role: "Frontend engineer in a 45+ engineer program",
+    image: "/projects/network-platform.jpg",
     description:
       "A large platform for a major networking-industry client, built by 45+ engineers with an external partner team. I built some of its most complex screens and later moved the whole app onto the shared design system.",
     highlights: [
@@ -330,6 +332,7 @@ export const projects: Project[] = [
     subtitle: "Computer vision × football",
     year: "2024",
     role: "Team project, full stack and ML integration",
+    image: "/projects/livecalcio.jpg",
     description:
       "Tap a player in a football video and see their stats. A mobile app that detects players and reads jersey numbers in match footage, then shows how close each player is to breaking a record.",
     highlights: [

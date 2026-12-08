@@ -102,7 +102,7 @@ export default function Projects() {
             </div>
           </div>
         ) : (
-          <div ref={track} className="container-x mt-12 flex flex-col gap-6">
+          <div ref={track} className="container-x mt-12 grid gap-6 md:grid-cols-2">
             {projects.map((p) => (
               <Card key={p.index} p={p} stacked />
             ))}
@@ -160,7 +160,7 @@ function Card({ p, stacked = false }: { p: Project; stacked?: boolean }) {
               className={cn(
                 "mb-6 overflow-hidden rounded-xl border border-line/80 bg-ink-3",
                 // Pinned cards must fit the viewport, so drop the image on short screens
-                stacked ? "h-48 md:h-64" : "h-32 xl:h-36 [@media(max-height:860px)]:hidden",
+                stacked ? "h-44 lg:h-52" :"h-32 xl:h-36 [@media(max-height:860px)]:hidden",
               )}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
